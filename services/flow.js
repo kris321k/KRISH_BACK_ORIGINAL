@@ -1,6 +1,3 @@
-// Added a `delay` property in milliseconds to each step.
-// The frontend will use this to disable the "Next" button for a set time.
-// Delays are estimates: text ~5s, images ~10s, audio/video ~ a few minutes.
 const flow = {
   0: {
     text: `__**Working the 12 Steps with Roy T.**__\n\n**Introduction**\n\nHi ! My name is Roy T. and I am a recovered alcoholic and addict.\nThank you for asking me to share my step experience with you.\nPlease note the word 'sponsor' is not in the first 164 pages of the AA basic text so I can't be your Sponsor 😊\n\nThe authors use the terms:\n● 'spiritual advisor' (pg63),\n● 'close mouthed friend' (pg74),\n● and 'practical advisor' (pg96).\n\nSo I will be happy to be your Practical Advisor (PA) Spiritual Guide (SG) and Close Mouthed Friend (CMF) 😁\n\nAlternatively you can find many NONSORS in AA 😂`,
@@ -26,7 +23,7 @@ const flow = {
     delay: 15000, // 15 seconds
     nextStep: 4,
   },
-   4: {
+    4: {
     images: ["/public/images/Step_0_2.jpeg"],
     continuePrompt: `Click "Next" to continue`,
     delay: 5000,
@@ -135,12 +132,175 @@ const flow = {
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
     nextStep: 19,
-    awaitsUserInput: true,
   },
   19: {
     text: `You have completed the pre-step work. Please message me when you are ready to discuss.`,
     awaitsUserInput: true,
-    nextStep: null, // End of the automated flow
+    nextStep: 20,
+  },
+  20: {
+    images: ["/public/images/Step_1_0.jpeg"],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 5000,
+    nextStep: 21,
+  },
+  21: {
+    text: `Here are the Step 1 “suggestions”\n\n1. If you have not already, then please read FROM page 0 (the 1st blank page of the big book where your decision signature is ), the title page, the preface, all the forewords 1 2 3 4, the doctors opinion and UPTO pg 16 (the end of Bills Story) -- please underline or highlight any words or sentences that you identified with\n\n2. Listen to my sharing on Step 1\n\n3. View the Step 1 worksheet PDF and use it to refer to your Big Book. (Some people have told me that they found it helpful to print the PDF!)\n\n4. Listen to the Deep Dive Review - Demystifying Powerlessness and Unmanageability\n\n5. View the Step 1 Summary PDF`,
+    continuePrompt: `Click "Next" to continue`,
+    delay: 20000,
+    nextStep: 22,
+  },
+  22: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_1Share.mp3', caption: 'Listen to Step 1 Sharing' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 23,
+  },
+  23: {
+    attachments: [
+      { type: 'pdf', url: '/public/files/Step_1_Worksheet.pdf', caption: 'View Step 1 Worksheet (PDF)' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 5, // 5 minutes
+    nextStep: 24,
+  },
+  24: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_1Bonus_Dict.mp3', caption: 'Listen to Step 1 Bonus Dictation' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 10, // 10 minutes
+    nextStep: 25,
+  },
+  25: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_1DeepDrive.mp3', caption: 'Listen to the Deep Dive Review' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 26,
+  },
+  26: {
+    attachments: [
+      { type: 'pdf', url: '/public/files/Step_1_Summary.pdf', caption: 'View Step 1 Summary (PDF)' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 2, // 2 minutes
+    nextStep: 27,
+    awaitsUserInput: true,
+  },
+  27: {
+    images: ["/public/images/Step_2_0.jpeg"],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 5000,
+    nextStep: 28,
+  },
+  28: {
+    text: `Here are the Step 2 “suggestions”\n\n1. Now that you have taken Step 1, please read and study pg 17 to 57 ... chapters 2, 3 and 4 as well as Appendix II - Spiritual Appendix -- -- please underline or highlight any words or sentences that you identified with ..\n\n2. Listen to my sharing on Step 2\n\n3. View the Step 2 worksheet PDF and use it to refer to your Big Book. (Some people have told me that they found it helpful to print the PDF!)\n\n4. Listen to the Deep Dive Review - Insanity, Belief, Power, and the Simple Path to Psychic Change\n\n5. View the Step 2 Summary PDF`,
+    continuePrompt: `Click "Next" to continue`,
+    delay: 20000,
+    nextStep: 29,
+  },
+  29: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_2_Share.mp3', caption: 'Listen to Step 2 Sharing' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 30,
+  },
+  30: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step2_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 31,
+  },
+  31: {
+    attachments: [
+      { type: 'pdf', url: '/public/files/Step_2_Summary.pdf', caption: 'View Step 2 Summary (PDF)' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 2, // 2 minutes
+    nextStep: 32,
+    awaitsUserInput: true,
+  },
+  32: {
+    images: ["/public/images/Step_3_0.jpeg"],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 5000,
+    nextStep: 33,
+  },
+  33: {
+    text: `Here are the Step 3 “suggestions”\n\n1. Now that you have taken Step 2, please read pg 58 59 60 61 62 till last para of pg 63-- please underline or highlight any words or sentences that you identified with ..\n\n2. Listen to my sharing on Step 3\n\n3. View the Step 3 worksheet PDF and use it to refer to your Big Book. (Some people have told me that they found it helpful to print the PDF!)\n\n4. Listen to the Deep Dive Review - The Keystone to Freedom - Turning Will And Life Over\n\n5. View the Step 3 Summary PDF`,
+    continuePrompt: `Click "Next" to continue`,
+    delay: 20000,
+    nextStep: 34,
+  },
+  34: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step3_Share.mp3', caption: 'Listen to Step 3 Sharing' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 35,
+  },
+  35: {
+    attachments: [
+      { type: 'pdf', url: '/public/files/Step_3_Worksheet.pdf', caption: 'View Step 3 Worksheet (PDF)' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 5, // 5 minutes
+    nextStep: 36,
+  },
+  36: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_3_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 37,
+    awaitsUserInput: true,
+  },
+  37: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_4_Share.mp3', caption: 'Listen to Step 4 Sharing' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 38,
+  },
+  38: {
+    attachments: [
+      { type: 'pdf', url: '/public/files/Step_4_Worksheet.pdf', caption: 'View Step 4 Worksheet (PDF)' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 5, // 5 minutes
+    nextStep: 39,
+  },
+  39: {
+    attachments: [
+      { type: 'audio', url: '/public/audio/Step_4_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 15, // 15 minutes
+    nextStep: 40,
+  },
+  40: {
+    attachments: [
+      { type: 'pdf', url: '/public/files/Step_4_Summary.pdf', caption: 'View Step 4 Summary (PDF)' }
+    ],
+    continuePrompt: `Click "Next" to continue`,
+    delay: 60000 * 2, // 2 minutes
+    nextStep: 41,
+  },
+  41: {
+    text: `You have completed the Step 4 materials. Please message me when you are ready to discuss.`,
+    awaitsUserInput: true,
+    nextStep: null, // End of this sequence
   }
 };
 
