@@ -1,5 +1,4 @@
-const AudioPlay = require("../services/audioPlay")
-
+const play = require("../services/mediaPlaying")
 
 const audioPlayer = (req, res) => {
 
@@ -9,13 +8,11 @@ const audioPlayer = (req, res) => {
 
         const filename = req.params.filename
         const range = req.headers.range
-                
-
-        const { file, headers } = AudioPlay(filename, range)
-    
-        res.writeHead(206, headers)
-        file.pipe(res)
-
+        
+        res.status(201).json({
+            'filename' : filename
+        })
+   
     } catch (error) {
 
         res.status(500).json({
@@ -23,6 +20,5 @@ const audioPlayer = (req, res) => {
         })
     }
 }
-
 
 module.exports = audioPlayer

@@ -5,7 +5,7 @@ const AudioPlay = (filename, range) => {
 
     const filePath = path.join(process.cwd(), "public", "audio", filename)
 
-    
+
 
     if (!fs.existsSync(filePath)) {
         throw new Error("Audio file not found")
@@ -18,7 +18,6 @@ const AudioPlay = (filename, range) => {
         throw new Error("Range header not specified")
     }
 
-    
     const parts = String(range).replace(/bytes=/, "").split("-")
     const start = parseInt(parts[0], 10)
     const end = parts[1] ? parseInt(parts[1], 10) : fileSize - 1
@@ -26,10 +25,9 @@ const AudioPlay = (filename, range) => {
     if (start >= fileSize || end >= fileSize) {
         throw new Error("Range out of bounds")
     }
-    
+
     const chunkSize = end - start + 1
     const file = fs.createReadStream(filePath, { start, end })
-
 
     const headers = {
         "Content-Range": `bytes ${start}-${end}/${fileSize}`,
@@ -39,7 +37,7 @@ const AudioPlay = (filename, range) => {
     }
 
     return { file, headers }
-    
+
 }
 
 module.exports = AudioPlay

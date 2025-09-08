@@ -1,7 +1,8 @@
-const play = require("../services/videoplaying")
+const play = require("../services/mediaPlaying")
 
 
-const videoPlayer = (req, res) => {
+
+const mediaPlayer = (req, res) => {
 
 
     try {
@@ -10,13 +11,12 @@ const videoPlayer = (req, res) => {
         const filename = req.params.filename
         const range = req.headers.range
 
-        console.log(filename)
 
         const { file, headers } = play(filename, range)
 
         res.writeHead(206, headers)
         file.pipe(res)
-        
+
     } catch (error) {
 
         res.status(500).json({
@@ -25,5 +25,4 @@ const videoPlayer = (req, res) => {
     }
 }
 
-
-module.exports = videoPlayer
+module.exports = mediaPlayer
