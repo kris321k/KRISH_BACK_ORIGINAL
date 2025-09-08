@@ -68,12 +68,13 @@ const flow = {
   },
   10: {
     attachments: [
-      { type: 'video', url: '/public/movies/movie1.mp4', caption: 'Watch "My Name is Bill W."' }
+      { type: 'video', url: '/video/movie1.mp4', caption: 'Watch "My Name is Bill W."' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 30, // 30 minutes
     nextStep: 11,
   },
+  
   11: {
     text: `**"When Love Is Not Enough"** - The Lois Wilson Story (Bill W's wife)`,
     images: ["/public/images/movie2.jpeg"],
@@ -83,12 +84,13 @@ const flow = {
   },
   12: {
     attachments: [
-      { type: 'video', url: '/public/movies/movie2.mp4', caption: 'Watch "When Love Is Not Enough"' }
+      { type: 'video', url: '/video/movie2.mp4', caption: 'Watch "When Love Is Not Enough"' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 30, // 30 minutes
     nextStep: 13,
   },
+
   13: {
     text: `Thanks for watching the movies-\n\nNow its time to begin the Steps!!!\n\nTHE STEPWALK BEGINS HERE 🙏`,
     images: ["/public/images/Sponsor.jpeg"],
