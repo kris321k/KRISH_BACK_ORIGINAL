@@ -45,7 +45,7 @@ const flow = {
   7: {
     text: `Thank you for making the decision ☺.\n\nNow I will send you 2 old sharing's of mine for you to listen to before we start the step study.\n\nPlease continue after listening to the shares!`,
     attachments: [
-        { type: 'audio', url: '/public/audio/Slogans.mp3', caption: 'Roy T.. Primary Purpose Group, Long Island NY 2013' }
+        { type: 'audio', url: '/audio/Slogans.mp3', caption: 'Roy T.. Primary Purpose Group, Long Island NY 2013' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 5, // 5 minutes
@@ -53,7 +53,7 @@ const flow = {
   },
   8: {
     attachments: [
-        { type: 'audio', url: '/public/audio/aas_roys_story.mp3', caption: 'Roy T - Lincoln Nebraska 2016' }
+        { type: 'audio', url: '/audio/aas_roys_story.mp3', caption: 'Roy T - Lincoln Nebraska 2016' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 10, // 10 minutes
@@ -112,7 +112,7 @@ const flow = {
   },
   16: {
     attachments: [
-        { type: 'audio', url: '/public/audio/History.mp3', caption: 'Listen to History Sharing' }
+        { type: 'audio', url: '/audio/History.mp3', caption: 'Listen to History Sharing' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -154,7 +154,7 @@ const flow = {
   },
   22: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step_1Share.mp3', caption: 'Listen to Step 1 Sharing' }
+      { type: 'audio', url: '/audio/Step_1Share.mp3', caption: 'Listen to Step 1 Sharing' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -170,7 +170,7 @@ const flow = {
   },
   24: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step_1Bonus_Dict.mp3', caption: 'Listen to Step 1 Bonus Dictation' }
+      { type: 'audio', url: '/audio/Step_1Bonus_Dict.mp3', caption: 'Listen to Step 1 Bonus Dictation' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 10, // 10 minutes
@@ -178,7 +178,7 @@ const flow = {
   },
   25: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step_1DeepDrive.mp3', caption: 'Listen to the Deep Dive Review' }
+      { type: 'audio', url: '/audio/Step_1DeepDrive.mp3', caption: 'Listen to the Deep Dive Review' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -207,7 +207,7 @@ const flow = {
   },
   29: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step_2_Share.mp3', caption: 'Listen to Step 2 Sharing' }
+      { type: 'audio', url: '/audio/Step_2_Share.mp3', caption: 'Listen to Step 2 Sharing' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -215,7 +215,7 @@ const flow = {
   },
   30: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step2_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
+      { type: 'audio', url: '/audio/Step2_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -244,7 +244,7 @@ const flow = {
   },
   34: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step3_Share.mp3', caption: 'Listen to Step 3 Sharing' }
+      { type: 'audio', url: '/audio/Step3_Share.mp3', caption: 'Listen to Step 3 Sharing' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -260,7 +260,7 @@ const flow = {
   },
   36: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step_3_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
+      { type: 'audio', url: '/audio/Step_3_Deep_Drive.mp3', caption: 'Listen to the Deep Dive Review' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
@@ -269,7 +269,7 @@ const flow = {
   },
   37: {
     attachments: [
-      { type: 'audio', url: '/public/audio/Step_4_Share.mp3', caption: 'Listen to Step 4 Sharing' }
+      { type: 'audio', url: '/audio/Step_4_Share.mp3', caption: 'Listen to Step 4 Sharing' }
     ],
     continuePrompt: `Click "Next" to continue`,
     delay: 60000 * 15, // 15 minutes
